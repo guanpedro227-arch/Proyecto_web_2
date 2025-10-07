@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artículos - Mi Sitio de Maquetación</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #6a1b9a, #8e24aa, #ab47bc);
+        }
+
+        header {
+            background-color: #9c27b0;
+            text-align: center;
+            padding: 1rem;
+            border-bottom: 3px solid #fff;
+        }
+
+        nav {
+            background-color: #8e24aa;
+            text-align: center;
+            padding: 0.6rem 0;
+            border-bottom: 2px solid #fff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 1.5rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ffeb3b;
+            text-decoration: underline;
+        }
+
+        main {
+            flex: 1;
+            padding: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+
+        article {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: transform 0.2s ease;
+        }
+
+        article:hover {
+            transform: translateY(-5px);
+        }
+
+        article h3 {
+            color: #ffeb3b;
+            margin-bottom: 0.8rem;
+        }
+
+        article p {
+            line-height: 1.6;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 1rem;
+        }
+
+        footer {
+            background-color: #9c27b0;
+            text-align: center;
+            padding: 1rem;
+            border-top: 3px solid #fff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mi Sitio de Maquetación</h1>
+        <p>Artículos sobre diseño y desarrollo web</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="galeria.html">Galería</a>
+        <a href="info_complementaria.html">Información Complementaria</a>
+    </nav>
+
+    <main>
+        <h2>Artículos Destacados</h2>
+
+        <article>
+            <h3>Beneficios de aprender programación</h3>
+            <p>
+                Aprender programación no solo te permite crear sitios web o aplicaciones, sino que también mejora tu pensamiento lógico y tu capacidad para resolver problemas.
+                Además, abre oportunidades laborales en múltiples sectores relacionados con la tecnología.
+            </p>
+            <img src="persona_programando_laptop2.jpg" alt="Persona programando en laptop">
+        </article>
+
+        <article>
+            <h3>Importancia del diseño web responsivo</h3>
+            <p>
+                Hoy en día, los usuarios acceden a internet desde dispositivos muy diferentes: computadoras, tablets y teléfonos.  
+                El diseño web responsivo permite que una misma página se adapte automáticamente a cada pantalla, ofreciendo una mejor experiencia visual y de navegación.
+            </p>
+            <img src="ejemplo2.jpg" alt="Ejemplo de diseño responsivo">
+        </article>
+    </main>
+
+    <footer>
+        &copy; 2025 Mi Sitio de Maquetación - Todos los derechos reservados
+    </footer>
+</body>
+</html>

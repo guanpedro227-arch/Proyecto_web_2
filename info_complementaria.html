@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información Complementaria - Mi Sitio de Maquetación</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #6a1b9a, #8e24aa, #ab47bc);
+        }
+
+        header {
+            background-color: #9c27b0;
+            text-align: center;
+            padding: 1rem;
+            border-bottom: 3px solid #fff;
+        }
+
+        nav {
+            background-color: #8e24aa;
+            text-align: center;
+            padding: 0.6rem 0;
+            border-bottom: 2px solid #fff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ffeb3b;
+            transform: scale(1.05);
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        .recuadro {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 20px;
+            max-width: 900px;
+            width: 100%;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(5px);
+            animation: aparecer 1s ease-out;
+        }
+
+        .recuadro h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            text-align: center;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+        }
+
+        .recuadro p {
+            text-align: justify;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .tarjeta {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 15px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tarjeta:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+        }
+
+        .tarjeta h3 {
+            color: #ffeb3b;
+            margin-bottom: 0.8rem;
+        }
+
+        .tarjeta p {
+            font-size: 1rem;
+            text-align: justify;
+        }
+
+        .tarjeta a {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer {
+            background-color: #9c27b0;
+            text-align: center;
+            padding: 1rem;
+            border-top: 3px solid #fff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mi Sitio de Maquetación</h1>
+        <p>Información complementaria y recursos</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="articulos.html">Artículos</a>
+        <a href="galeria.html">Galería</a>
+    </nav>
+
+    <main>
+        <div class="recuadro">
+            <h2>Información Complementaria</h2>
+            <p>
+                En esta sección encontrarás recursos adicionales, enlaces de apoyo y material útil para seguir aprendiendo sobre diseño web, maquetación y desarrollo frontend.  
+                Estos enlaces te ayudarán a reforzar los conceptos vistos en clase y explorar nuevas herramientas para tus proyectos.
+            </p>
+
+            <div class="info">
+                <div class="tarjeta">
+                    <h3>📘 Guía de HTML y CSS</h3>
+                    <p>
+                        Aprende la estructura básica del HTML y cómo darle estilo con CSS.  
+                        Ideal para principiantes en el diseño web.
+                    </p>
+                    <p><a href="https://developer.mozilla.org/es/docs/Learn" target="_blank">Visitar MDN Web Docs</a></p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>🧠 Tutorial de Flexbox</h3>
+                    <p>
+                        Un recurso visual e interactivo para dominar el sistema de diseño flexible en CSS.  
+                        Practica directamente en el navegador.
+                    </p>
+                    <p><a href="https://flexboxfroggy.com/#es" target="_blank">Jugar con Flexbox Froggy</a></p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>🎨 Colores y Degradados</h3>
+                    <p>
+                        Genera combinaciones de colores y degradados personalizados para tus sitios web.  
+                        Perfecto para mejorar el diseño visual.
+                    </p>
+                    <p><a href="https://cssgradient.io/" target="_blank">Explorar CSS Gradient</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 Mi Sitio de Maquetación - Todos los derechos reservados
+    </footer>
+</body>
+</html>
